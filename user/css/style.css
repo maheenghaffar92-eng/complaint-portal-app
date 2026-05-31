@@ -1,0 +1,70 @@
+.cl{
+background-color:whitesmoke;   
+ 
+}
+
+.cow{
+background-color: #00C332;  
+color:#FFFF;  
+}
+
+.cow:hover{
+color:#0A3D62;    
+}
+
+.cp{
+color:black;    
+}
+
+body{
+  background-color:#0A3D62;    
+}
+
+.cf{
+background-color:rgba(0, 0, 0, 0.1);
+}
+
+.cf:hover{
+box-shadow:0 0 60px #00c331bb ;    
+}
+
+.um{
+    background-color:#0A3D62;   
+}
+
+
+.cou{
+background-color: #00C332;  
+color:#FFFF;  
+border-radius:10px ;
+
+}
+
+.cou:hover{
+color:#0A3D62;    
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto; 
+  background-color: whitesmoke;   /* Change if needed */
+  text-align: center;
+  padding: 15px 0;
+  color:black;
+  font-size: 14px;
+}
+
+.footer span {
+  font-weight: 600;
+  color: #0A3D62; /* Highlight your name */
+}
+

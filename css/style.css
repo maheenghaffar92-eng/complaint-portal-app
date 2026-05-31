@@ -1,0 +1,88 @@
+.cl{
+background-color:whitesmoke;   
+ 
+}
+
+.cow{
+background-color: #00C332;  
+color:#FFFF;  
+}
+
+.cow:hover{
+color:#0A3D62;    
+}
+
+.cp{
+color:black;    
+}
+
+body{
+  background-color:#0A3D62;  
+  transition: 1s;  
+}
+
+.cf{
+background-color:rgba(0, 0, 0, 0.1);
+}
+
+.cf:hover{
+box-shadow:0 0 60px #00c331bb ; 
+transition:1s ;   
+}
+
+.um{
+    background-color:#0A3D62;   
+}
+
+
+.cou{
+background-color: #00C332;  
+color:#0A3D62;   
+border-radius:10px ;
+
+}
+
+
+.cou{
+background-color: #00C332;  
+color:#0A3D62;   
+border-radius:10px ;
+
+}
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto; 
+  background-color: whitesmoke;   /* Change if needed */
+  text-align: center;
+  padding: 15px 0;
+  color:black;
+  font-size: 14px;
+  font-weight:900;
+ 
+}
+
+.footer span {
+  font-weight: 900;
+  color: #0A3D62; /* Highlight your name */
+}
+
+.cu{
+  color: #0A3D62;
+}
+
+.tdu{
+height: 45px !important;  
+
+}
+
